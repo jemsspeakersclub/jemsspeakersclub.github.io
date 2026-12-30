@@ -57,7 +57,7 @@ blockquote{margin:22px 0;padding:6px 0 6px 20px;border-left:4px solid var(--red)
 .chips span{background:var(--navy);color:#fff;border-radius:999px;padding:4px 14px;font-size:.88rem}
 footer{background:var(--navy);color:#d3dbef;padding:30px 0;font-size:.9rem}
 .note{font-size:.85rem;color:var(--mute)}
-.sw{display:none}body.sw .sw{display:revert}body.sw .en{display:none}
+.sw{display:none}body.lang-sw .sw{display:revert}body.lang-sw .en{display:none}
 @media(max-width:800px){.hero .wrap,.story,.grid3,.grid2{grid-template-columns:1fr}}
 </style>
 </head>
@@ -77,7 +77,7 @@ footer{background:var(--navy);color:#d3dbef;padding:30px 0;font-size:.9rem}
 <div class="hero" id="top"><div class="wrap">
 <div>
 <p class="tag"><span class="en">A safe-space movement for voice, leadership and action</span><span class="sw">Harakati ya nafasi salama ya sauti, uongozi na vitendo</span></p>
-<h1>Empowering Voices, Building Leaders, Transforming Communities.</h1>
+<h1><span class="en">Empowering Voices, Building Leaders, Transforming Communities.</span><span class="sw">Kuwezesha Sauti, Kujenga Viongozi, Kubadilisha Jamii.</span></h1>
 <p class="sub"><span class="en">JEM's Speakers Club helps people, especially youth, speak with confidence, think deeply and act on the real challenges in their communities.</span><span class="sw">JEM's Speakers Club husaidia watu, hasa vijana, kuzungumza kwa ujasiri, kufikiri kwa kina na kuchukua hatua kuhusu changamoto halisi za jamii zao.</span></p>
 <a class="btn" href="#join"><span class="en">Join the family</span><span class="sw">Jiunge na familia</span></a>
 <a class="btn ghost" href="#tabora"><span class="en">See our Tabora engagement</span><span class="sw">Tazama tukio letu la Tabora</span></a>
@@ -136,7 +136,7 @@ footer{background:var(--navy);color:#d3dbef;padding:30px 0;font-size:.9rem}
 <div class="tl"><b>2019 to 2022</b><br><span class="en">The idea grows into talk shows (TOBox, Brief Talks, Set Talks), expressive platforms (Inking Heart, Shairi Fikiri) and the concept of Youth Set.</span><span class="sw">Wazo linakua na kuwa vipindi vya mazungumzo (TOBox, Brief Talks, Set Talks), majukwaa ya kujieleza (Inking Heart, Shairi Fikiri) na dhana ya Youth Set.</span></div>
 <div class="tl"><b><span class="en">Registration</span><span class="sw">Usajili</span></b><br><span class="en">JSC is formally registered as a national NGO (Reg. No. 00NGO/R/5592), a declaration that this matters enough to be built with intention.</span><span class="sw">JSC inasajiliwa rasmi kama shirika lisilo la kiserikali la kitaifa (Na. ya Usajili 00NGO/R/5592), tamko kwamba jambo hili ni muhimu vya kutosha kujengwa kwa makusudi.</span></div>
 <div class="tl"><b>2026</b><br><span class="en">After a season of pause and reflection, JSC is being rebuilt, more carefully and sustainably, as a movement-first, system-driven platform.</span><span class="sw">Baada ya kipindi cha kusimama na kutafakari, JSC inajengwa upya, kwa uangalifu na uendelevu zaidi, kama jukwaa linaloanzia kwenye harakati na kuongozwa na mifumo.</span></div>
-<div class="tl"><b>December 2026 / Desemba 2026</b><br><span class="en">Our first physical engagement outside Dar es Salaam, in Tabora, with the AGC Uzunguni community. Phenias Fedrick, Founder Member and General Secretary, is from Tabora and helped open the door.</span><span class="sw">Tukio letu la kwanza la ana kwa ana nje ya Dar es Salaam, Tabora, pamoja na jamii ya AGC Uzunguni. Phenias Fedrick, Mwanachama Mwanzilishi na Katibu Mkuu, anatoka Tabora na alisaidia kufungua mlango.</span></div>
+<div class="tl"><b><span class="en">December 2026</span><span class="sw">Desemba 2026</span></b><br><span class="en">Our first physical engagement outside Dar es Salaam, in Tabora, with the AGC Uzunguni community. Phenias Fedrick, Founder Member and General Secretary, is from Tabora and helped open the door.</span><span class="sw">Tukio letu la kwanza la ana kwa ana nje ya Dar es Salaam, Tabora, pamoja na jamii ya AGC Uzunguni. Phenias Fedrick, Mwanachama Mwanzilishi na Katibu Mkuu, anatoka Tabora na alisaidia kufungua mlango.</span></div>
 </div>
 <p class="note"><span class="en">JSC is one of the visions under the Jemicit Impact Hub family of initiatives.</span><span class="sw">JSC ni moja ya maono chini ya familia ya miradi ya Jemicit Impact Hub.</span></p>
 </div></section>
@@ -175,7 +175,7 @@ footer{background:var(--navy);color:#d3dbef;padding:30px 0;font-size:.9rem}
 (function(){
   var b=document.body,en=document.getElementById('b-en'),sw=document.getElementById('b-sw');
   function set(l){
-    b.classList.toggle('sw',l==='sw');document.documentElement.lang=l==='sw'?'sw':'en';
+    b.classList.toggle('lang-sw',l==='sw');document.documentElement.lang=l==='sw'?'sw':'en';
     en.classList.toggle('on',l!=='sw');sw.classList.toggle('on',l==='sw');
     try{localStorage.setItem('jsc-lang',l)}catch(e){}
   }
