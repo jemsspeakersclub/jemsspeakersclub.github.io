@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JEM's Speakers Club (JSC) | Empowering Voices, Building Leaders, Transforming Communities</title>
+<meta name="claude:search" content="Draft bilingual (English and Kiswahili) one-page website for JEM's Speakers Club, a Tanzanian safe-space movement for youth expression, leadership and community action. Built from the original Master Vision Document and Written Vision: philosophy, purpose, vision, mission, five areas of work, who it serves, the journey from 2019, and the December 2026 Tabora engagement, with a membership form link. A language switch changes all text between English and Kiswahili.">
+<style>
+:root{--navy:#1f3864;--deep:#16284a;--red:#b22234;--paper:#f7f5f1;--ink:#1c2538;--mute:#5b6480;--line:#e3dfd6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Cambria,Georgia,'Times New Roman',serif;color:var(--ink);background:var(--paper);line-height:1.65;font-size:17px}
+h1,h2,h3{line-height:1.2;margin:0 0 .5em;color:var(--navy)}
+a{color:var(--red)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:10;background:var(--navy);color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px;flex-wrap:wrap}
+.brand{font-weight:700;font-size:1.15rem;color:#fff;text-decoration:none}
+nav{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+nav a{color:#d3dbef;text-decoration:none;font-size:.92rem}nav a:hover{color:#fff}
+.lang{display:flex;border:1px solid #7a8bb5;border-radius:999px;overflow:hidden}
+.lang button{background:none;border:0;color:#d3dbef;padding:5px 12px;font:inherit;font-size:.85rem;cursor:pointer}
+.lang button.on{background:var(--red);color:#fff}
+.hero{background:var(--navy);color:#fff;padding:64px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+.hero h1{font-size:clamp(2rem,5vw,3.2rem);color:#fff}
+.hero p.tag{color:#f3b0b8;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem;font-weight:700}
+.hero p.sub{color:#d3dbef;font-size:1.1rem}
+.hero img{width:100%;border-radius:16px;display:block;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.btn{display:inline-block;background:var(--red);color:#fff;padding:12px 24px;border-radius:999px;text-decoration:none;font-weight:700;margin:6px 10px 6px 0}
+.btn.ghost{background:none;border:1.5px solid #9fb0dc;color:#fff}
+section{padding:62px 0}
+section.alt{background:#fff}
+.kicker{color:var(--red);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:.78rem;margin:0 0 .4em}
+.lead{font-size:1.15rem;max-width:760px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;border-top:4px solid var(--red)}
+section.alt .card{background:var(--paper)}
+.card h3{font-size:1.2rem}
+.card p{margin:0}
+.motto{background:var(--deep);color:#fff;text-align:center;padding:50px 0}
+.motto p{font-size:clamp(1.3rem,3.2vw,2rem);margin:.2em 0}
+.motto b{color:#f3b0b8}
+blockquote{margin:22px 0;padding:6px 0 6px 20px;border-left:4px solid var(--red);font-size:1.25rem;font-style:italic;color:var(--navy);max-width:760px}
+.areas{display:grid;gap:14px}
+.area{display:grid;grid-template-columns:44px 1fr;gap:14px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px}
+.area .l{font-size:1.8rem;font-weight:700;color:var(--red);line-height:1}
+.area h3{font-size:1.1rem;margin-bottom:.2em}.area p{margin:0;color:var(--mute);font-size:.97rem}
+.timeline{border-left:3px solid var(--red);margin:20px 0 0 8px;padding-left:22px}
+.tl{margin-bottom:22px;position:relative}
+.tl:before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--red)}
+.tl b{color:var(--navy)}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.photos img{width:100%;border-radius:12px;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chips span{background:var(--navy);color:#fff;border-radius:999px;padding:4px 14px;font-size:.88rem}
+footer{background:var(--navy);color:#d3dbef;padding:30px 0;font-size:.9rem}
+.note{font-size:.85rem;color:var(--mute)}
+.sw{display:none}body.sw .sw{display:revert}body.sw .en{display:none}
+@media(max-width:800px){.hero .wrap,.story,.grid3,.grid2{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="#top">JEM's Speakers Club</a>
+<nav>
+<a href="#why"><span class="en">Why JSC</span><span class="sw">Kwa nini JSC</span></a>
+<a href="#purpose"><span class="en">Purpose</span><span class="sw">Kusudi</span></a>
+<a href="#work"><span class="en">What we do</span><span class="sw">Tunachofanya</span></a>
+<a href="#journey"><span class="en">Our journey</span><span class="sw">Safari yetu</span></a>
+<a href="#tabora"><span class="en">Tabora</span><span class="sw">Tabora</span></a>
+<a href="#join"><span class="en">Join</span><span class="sw">Jiunge</span></a>
+<div class="lang" role="group" aria-label="Language"><button id="b-en" class="on" type="button">EN</button><button id="b-sw" type="button">SW</button></div>
+</nav></div></header>
+
+<div class="hero" id="top"><div class="wrap">
+<div>
+<p class="tag"><span class="en">A safe-space movement for voice, leadership and action</span><span class="sw">Harakati ya nafasi salama ya sauti, uongozi na vitendo</span></p>
+<h1>Empowering Voices, Building Leaders, Transforming Communities.</h1>
+<p class="sub"><span class="en">JEM's Speakers Club helps people, especially youth, speak with confidence, think deeply and act on the real challenges in their communities.</span><span class="sw">JEM's Speakers Club husaidia watu, hasa vijana, kuzungumza kwa ujasiri, kufikiri kwa kina na kuchukua hatua kuhusu changamoto halisi za jamii zao.</span></p>
+<a class="btn" href="#join"><span class="en">Join the family</span><span class="sw">Jiunge na familia</span></a>
+<a class="btn ghost" href="#tabora"><span class="en">See our Tabora engagement</span><span class="sw">Tazama tukio letu la Tabora</span></a>
+</div>
+<img src="img/hero.jpg" alt="Phenias, Rev. Meckson Cyprian and Joseph in JSC T-shirts at AGC Uzunguni, Tabora">
+</div></div>
+
+<div class="motto"><div class="wrap">
+<p><b>Speak to Unfold.</b> <b>Speak to Solve.</b> <b>Speak to Implement.</b></p>
+<p style="font-size:1rem;color:#d3dbef"><span class="en">Our philosophy: a way of approaching every conversation with purpose.</span><span class="sw">Falsafa yetu: njia ya kuikabili kila mazungumzo kwa kusudi.</span></p>
+</div></div>
+
+<section id="why"><div class="wrap">
+<p class="kicker"><span class="en">Why JSC exists</span><span class="sw">Kwa nini JSC ipo</span></p>
+<h2><span class="en">It began with a burden, not a plan</span><span class="sw">Ilianza na mzigo moyoni, si mpango</span></h2>
+<p class="lead"><span class="en">There are things people carry but do not say: questions, struggles, truths and ideas. Not because they do not exist, but because there is no space for them. Where there is silence, problems stay. JSC was born to create that space.</span><span class="sw">Kuna mambo watu wanayabeba lakini hawayasemi: maswali, changamoto, ukweli na mawazo. Si kwa sababu hayapo, bali kwa sababu hakuna nafasi kwa ajili yake. Pale penye ukimya, matatizo hubaki. JSC ilianzishwa kuunda nafasi hiyo.</span></p>
+<blockquote><span class="en">“People need people with a helping heart.”</span><span class="sw">“Watu wanahitaji watu wenye moyo wa kusaidia.”</span></blockquote>
+<p class="lead"><span class="en">Not perfect people. Not experts. People willing to listen, engage and care. JSC is not a typical NGO: it is a family and a safe space, open to everyone and not political, religious or tribal.</span><span class="sw">Si watu wakamilifu. Si wataalamu. Ni watu walio tayari kusikiliza, kushiriki na kujali. JSC si shirika la kawaida: ni familia na nafasi salama, wazi kwa kila mtu, na si ya kisiasa, kidini wala kikabila.</span></p>
+</div></section>
+
+<section id="purpose" class="alt"><div class="wrap">
+<p class="kicker"><span class="en">Purpose, vision and mission</span><span class="sw">Kusudi, maono na dhamira</span></p>
+<h2><span class="en">Three things we exist to do</span><span class="sw">Mambo matatu tunayoishi kufanya</span></h2>
+<div class="grid3">
+<div class="card"><h3><span class="en">Restore voice</span><span class="sw">Kurejesha sauti</span></h3><p><span class="en">Where there is silence, we help people speak.</span><span class="sw">Palipo na ukimya, tunasaidia watu kusema.</span></p></div>
+<div class="card"><h3><span class="en">Cultivate awareness</span><span class="sw">Kukuza ufahamu</span></h3><p><span class="en">Where there is confusion, we bring clarity.</span><span class="sw">Palipo na mkanganyiko, tunaleta uwazi.</span></p></div>
+<div class="card"><h3><span class="en">Inspire action</span><span class="sw">Kuchochea vitendo</span></h3><p><span class="en">Where there is stagnation, we move people to act.</span><span class="sw">Palipo na ukwamo, tunahamasisha kuchukua hatua.</span></p></div>
+</div>
+<div class="grid2" style="margin-top:22px">
+<div class="card"><h3><span class="en">Our vision</span><span class="sw">Maono yetu</span></h3><p><span class="en">A transformative community and movement that promotes open expression, critical thinking and solution-oriented dialogue, so people and societies can face neglected, sensitive and vital issues with courage, clarity and responsibility.</span><span class="sw">Jamii na harakati ya mabadiliko inayokuza uwazi wa kujieleza, kufikiri kwa kina na mazungumzo yanayotafuta suluhisho, ili watu na jamii wakabili masuala yaliyopuuzwa, nyeti na muhimu kwa ujasiri, uwazi na uwajibikaji.</span></p></div>
+<div class="card"><h3><span class="en">Our mission</span><span class="sw">Dhamira yetu</span></h3><p><span class="en">To foster a supportive and dynamic environment for expression, learning and action through creative, developmental and community-driven platforms: encouraging honesty and openness, building practical skills for problem-solving and leadership, facilitating dialogue on critical issues, inspiring responsible citizenship and empathy, and supporting vulnerable and underrepresented voices.</span><span class="sw">Kukuza mazingira yanayosaidia na yenye uhai kwa kujieleza, kujifunza na kutenda kupitia majukwaa ya ubunifu, ukuzaji na ya kijamii: kuhimiza uaminifu na uwazi, kujenga stadi za vitendo za kutatua matatizo na uongozi, kuwezesha mazungumzo kuhusu masuala muhimu, kuhamasisha uraia wenye uwajibikaji na huruma, na kusaidia sauti za walio hatarini na wasiosikika.</span></p></div>
+</div>
+</div></section>
+
+<section id="work"><div class="wrap">
+<p class="kicker"><span class="en">What we do</span><span class="sw">Tunachofanya</span></p>
+<h2><span class="en">Five areas of work</span><span class="sw">Maeneo matano ya kazi</span></h2>
+<div class="areas">
+<div class="area"><div class="l">A</div><div><h3><span class="en">Expression and safe-space platforms</span><span class="sw">Majukwaa ya kujieleza na nafasi salama</span></h3><p><span class="en">Physical and digital spaces to speak openly without fear: open forums, storytelling sessions and Inking Heart.</span><span class="sw">Nafasi za kimwili na za mtandaoni za kuzungumza wazi bila hofu: majukwaa huru, vikao vya kusimulia hadithi na Inking Heart.</span></p></div></div>
+<div class="area"><div class="l">B</div><div><h3><span class="en">Talks, media and content</span><span class="sw">Mazungumzo, vyombo vya habari na maudhui</span></h3><p><span class="en">Talk shows, discussions and digital content such as TOBox, Brief Talks and Set Talks, using media for education, awareness and amplifying diverse voices.</span><span class="sw">Vipindi vya mazungumzo, majadiliano na maudhui ya kidijitali kama TOBox, Brief Talks na Set Talks, kutumia vyombo vya habari kwa elimu, uhamasishaji na kuipa sauti mitazamo mbalimbali.</span></p></div></div>
+<div class="area"><div class="l">C</div><div><h3><span class="en">Capacity building and leadership</span><span class="sw">Kujenga uwezo na uongozi</span></h3><p><span class="en">Seminars, workshops and debates that build critical thinking, communication and leadership, and move people from ideas to implementation.</span><span class="sw">Semina, warsha na mijadala inayojenga fikra za kina, mawasiliano na uongozi, na kuwahamisha watu kutoka mawazo hadi utekelezaji.</span></p></div></div>
+<div class="area"><div class="l">D</div><div><h3><span class="en">Community engagement and social impact</span><span class="sw">Ushirikiano na jamii na athari za kijamii</span></h3><p><span class="en">Outreach, community dialogues and practical support for underprivileged groups, promoting responsibility and active citizenship.</span><span class="sw">Huduma kwa jamii, mazungumzo ya kijamii na msaada wa vitendo kwa makundi yenye uhitaji, kukuza uwajibikaji na uraia hai.</span></p></div></div>
+<div class="area"><div class="l">E</div><div><h3><span class="en">Integrative platforms</span><span class="sw">Majukwaa jumuishi</span></h3><p><span class="en">Platforms such as Youth Set that connect ideas, people and action across communities.</span><span class="sw">Majukwaa kama Youth Set yanayounganisha mawazo, watu na vitendo katika jamii mbalimbali.</span></p></div></div>
+</div>
+<h3 style="margin-top:34px"><span class="en">Who we serve</span><span class="sw">Tunawahudumia nani</span></h3>
+<p><span class="en">Youth (students, graduates and young professionals), people seeking a safe space to express themselves and grow, marginalised and underrepresented groups, and communities and institutions interested in dialogue and development.</span><span class="sw">Vijana (wanafunzi, wahitimu na wataalamu vijana), watu wanaotafuta nafasi salama ya kujieleza na kukua, makundi yaliyotengwa na yasiyosikika, pamoja na jamii na taasisi zinazopenda mazungumzo na maendeleo.</span></p>
+<p><span class="en">We stand with the Sustainable Development Goals 3, 4, 8, 16 and 17, and with governance, community empowerment and social protection.</span><span class="sw">Tunaunga mkono Malengo ya Maendeleo Endelevu namba 3, 4, 8, 16 na 17, pamoja na utawala bora, uwezeshaji wa jamii na ulinzi wa kijamii.</span></p>
+<div class="chips"><span>SDG 3</span><span>SDG 4</span><span>SDG 8</span><span>SDG 16</span><span>SDG 17</span></div>
+</div></section>
+
+<section id="journey" class="alt"><div class="wrap">
+<p class="kicker"><span class="en">Our journey</span><span class="sw">Safari yetu</span></p>
+<h2><span class="en">From a campus prize to a national movement</span><span class="sw">Kutoka tuzo ya chuoni hadi harakati ya kitaifa</span></h2>
+<div class="timeline">
+<div class="tl"><b>2019</b><br><span class="en">In his second year at Mzumbe University, founder Joseph Ernest Mshana starts small: the Speakers Club Prize at a student fellowship event, writings and themed discussions.</span><span class="sw">Akiwa mwaka wa pili Chuo Kikuu Mzumbe, mwanzilishi Joseph Ernest Mshana anaanza kidogo: Tuzo ya Speakers Club katika tukio la ushirika wa wanafunzi, maandishi na mijadala ya mada.</span></div>
+<div class="tl"><b>2019 to 2022</b><br><span class="en">The idea grows into talk shows (TOBox, Brief Talks, Set Talks), expressive platforms (Inking Heart, Shairi Fikiri) and the concept of Youth Set.</span><span class="sw">Wazo linakua na kuwa vipindi vya mazungumzo (TOBox, Brief Talks, Set Talks), majukwaa ya kujieleza (Inking Heart, Shairi Fikiri) na dhana ya Youth Set.</span></div>
+<div class="tl"><b><span class="en">Registration</span><span class="sw">Usajili</span></b><br><span class="en">JSC is formally registered as a national NGO (Reg. No. 00NGO/R/5592), a declaration that this matters enough to be built with intention.</span><span class="sw">JSC inasajiliwa rasmi kama shirika lisilo la kiserikali la kitaifa (Na. ya Usajili 00NGO/R/5592), tamko kwamba jambo hili ni muhimu vya kutosha kujengwa kwa makusudi.</span></div>
+<div class="tl"><b>2026</b><br><span class="en">After a season of pause and reflection, JSC is being rebuilt, more carefully and sustainably, as a movement-first, system-driven platform.</span><span class="sw">Baada ya kipindi cha kusimama na kutafakari, JSC inajengwa upya, kwa uangalifu na uendelevu zaidi, kama jukwaa linaloanzia kwenye harakati na kuongozwa na mifumo.</span></div>
+<div class="tl"><b>December 2026 / Desemba 2026</b><br><span class="en">Our first physical engagement outside Dar es Salaam, in Tabora, with the AGC Uzunguni community. Phenias Fedrick, Founder Member and General Secretary, is from Tabora and helped open the door.</span><span class="sw">Tukio letu la kwanza la ana kwa ana nje ya Dar es Salaam, Tabora, pamoja na jamii ya AGC Uzunguni. Phenias Fedrick, Mwanachama Mwanzilishi na Katibu Mkuu, anatoka Tabora na alisaidia kufungua mlango.</span></div>
+</div>
+<p class="note"><span class="en">JSC is one of the visions under the Jemicit Impact Hub family of initiatives.</span><span class="sw">JSC ni moja ya maono chini ya familia ya miradi ya Jemicit Impact Hub.</span></p>
+</div></section>
+
+<section id="tabora"><div class="wrap">
+<div class="story">
+<div>
+<p class="kicker"><span class="en">Latest story</span><span class="sw">Habari ya karibuni</span></p>
+<h2><span class="en">Tabora: Speak to Unfold. Speak to Solve. Speak to Implement.</span><span class="sw">Tabora: Sema ili Kufunua. Sema ili Kutatua. Sema ili Kutekeleza.</span></h2>
+<p><span class="en">On 27 December 2026, a leadership session for church leaders and a youth afternoon of capacity building, a debate and the Speakers Exemplary Prize, hosted by AGC Uzunguni (Carmel Temple). The day before, we joined Phenias's foundation for a dignity-kit outreach at Kitete Referral Hospital.</span><span class="sw">Tarehe 27 Desemba 2026, kikao cha uongozi kwa viongozi wa kanisa na alasiri ya vijana yenye kujenga uwezo, mdahalo na Tuzo ya Speakers Exemplary, tukikaribishwa na AGC Uzunguni (Carmel Temple). Siku moja kabla, tulijiunga na taasisi ya Phenias kwa huduma ya vifaa vya heshima katika Hospitali ya Rufaa ya Kitete.</span></p>
+<a class="btn" href="https://jemicit.blogspot.com/2026/12/speak-to-unfold-speak-to-solve-speak-to.html" target="_blank" rel="noopener"><span class="en">Read the full story on the Jemicit Blog</span><span class="sw">Soma habari kamili kwenye Jemicit Blog</span></a>
+</div>
+<div class="photos"><img src="img/leaders.jpg" alt="Church leaders holding JSC membership forms"><img src="img/prize.jpg" alt="A Speakers Exemplary Prize recipient with his certificate and T-shirt"></div>
+</div>
+</div></section>
+
+<section id="join" class="alt"><div class="wrap">
+<p class="kicker"><span class="en">Join us</span><span class="sw">Jiunge nasi</span></p>
+<h2><span class="en">Become part of the JSC family</span><span class="sw">Kuwa sehemu ya familia ya JSC</span></h2>
+<p class="lead"><span class="en">Membership is open to anyone who wants to speak, lead and help solve real problems. Fill in the one-page form in English or Kiswahili. The JSC leadership will communicate the next steps.</span><span class="sw">Uanachama uko wazi kwa yeyote anayetaka kuzungumza, kuongoza na kusaidia kutatua changamoto halisi. Jaza fomu ya ukurasa mmoja kwa Kiingereza au Kiswahili. Uongozi wa JSC utawasiliana nawe kuhusu hatua zinazofuata.</span></p>
+<a class="btn" href="https://docs.google.com/forms/d/1Gr0V8t31oFM9Wl4fEiqGAzXuRA1Qoaq79N82u1jglH4/viewform" target="_blank" rel="noopener"><span class="en">Open the membership form</span><span class="sw">Fungua fomu ya uanachama</span></a>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<p class="kicker"><span class="en">Contact</span><span class="sw">Mawasiliano</span></p>
+<h2><span class="en">Invite JSC to your community</span><span class="sw">Alika JSC kwenye jamii yako</span></h2>
+<p><span class="en">Churches, schools and youth groups: we would be glad to hear from you.</span><span class="sw">Makanisa, shule na vikundi vya vijana: tungefurahi kusikia kutoka kwenu.</span></p>
+<p><a href="mailto:speakersclub@clubmember.org">speakersclub@clubmember.org</a><br><a href="tel:+255743744471">+255 743 744 471</a></p>
+</div></section>
+
+<footer><div class="wrap">
+<p>JEM's Speakers Club (JSC) · Tanzania · NGO Reg. No. 00NGO/R/5592 · <span class="en">Speak to Unfold. Speak to Solve. Speak to Implement.</span><span class="sw">Sema ili Kufunua. Sema ili Kutatua. Sema ili Kutekeleza.</span></p>
+</div></footer>
+
+<script>
+(function(){
+  var b=document.body,en=document.getElementById('b-en'),sw=document.getElementById('b-sw');
+  function set(l){
+    b.classList.toggle('sw',l==='sw');document.documentElement.lang=l==='sw'?'sw':'en';
+    en.classList.toggle('on',l!=='sw');sw.classList.toggle('on',l==='sw');
+    try{localStorage.setItem('jsc-lang',l)}catch(e){}
+  }
+  en.onclick=function(){set('en')};sw.onclick=function(){set('sw')};
+  var s='en';try{s=localStorage.getItem('jsc-lang')||'en'}catch(e){}
+  set(s);
+})();
+</script>
+</body>
+</html>
